@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<!-- ===========================================================
+     VORLAGE FUER EINE NEUE ORTS-SEITE
+     -----------------------------------------------------------
+     So benutzt du diese Datei:
+     1. Kopiere diese Datei (Rechtsklick -> Kopieren, dann
+        Einfuegen im selben Ordner).
+     2. Benenne die Kopie um, z.B. "myrdalssandur.html"
+        (keine Leerzeichen oder Umlaute im Dateinamen!).
+     3. Oeffne die Kopie mit Notepad++ und ersetze ueberall
+        die Texte in [ECKIGEN KLAMMERN] durch deine eigenen
+        Informationen. Die Bereiche sind mit
+        "HIER ÄNDERN" markiert.
+     4. Speichern nicht vergessen!
+     5. Trage den neuen Ort zusaetzlich in js/locations.js ein,
+        damit er als Marker auf der Karte erscheint
+        (siehe Anleitung dort und in der README.md).
+     =========================================================== -->
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- HIER ÄNDERN: Seitentitel (erscheint im Browser-Tab) -->
+  <title>[ORTSNAME] – Island-Reiseführer</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="kopfbereich">
+    <a class="zurueck-link" href="../index.html">← Zur Karte</a>
+  </header>
+
+  <main class="orts-inhalt">
+
+    <!-- ===== HIER ÄNDERN: Name des Ortes ===== -->
+    <h2>[ORTSNAME]</h2>
+    <!-- ===== ENDE ===== -->
+
+    <!-- ===== HIER ÄNDERN: Hauptfoto =====
+         Ersetze die Zeile mit dem Platzhaltertext durch:
+         <img src="../Fotos/DEIN-DATEINAME.jpg" alt="[ORTSNAME]">
+         Lege dein Foto vorher im Ordner "Fotos" ab. -->
+    <div class="hero-foto">
+      Hauptfoto hier einfügen (siehe Kommentar im Quelltext)
+    </div>
+    <!-- ===== ENDE ===== -->
+
+    <!-- ===== HIER ÄNDERN: Beschreibungstext ===== -->
+    <div class="beschreibung">
+      <p>
+        [Hier deinen Text ueber den Ort einfuegen: Was gibt es zu sehen,
+        was sollte man wissen, eigene Tipps und Erlebnisse.]
+      </p>
+    </div>
+    <!-- ===== ENDE ===== -->
+
+    <!-- ===== HIER ÄNDERN: Google-Maps-Kartenausschnitt =====
+         Ersetze [LAT] und [LNG] (zwei Stellen unten) durch die
+         Koordinaten des Ortes, z.B. 64.1466 und -21.9426.
+         So findest du die Koordinaten: Google Maps oeffnen,
+         gewuenschten Ort mit Rechtsklick anklicken, die
+         angezeigten Zahlen anklicken um sie zu kopieren. -->
+    <div class="karten-ausschnitt">
+      <h3>So findest du diesen Ort</h3>
+      <iframe
+        src="https://www.google.com/maps?q=[LAT],[LNG]&z=15&output=embed"
+        loading="lazy"
+        title="Kartenausschnitt [ORTSNAME]">
+      </iframe>
+      <br>
+      <a class="google-maps-link"
+         href="https://www.google.com/maps/search/?api=1&query=[LAT],[LNG]"
+         target="_blank" rel="noopener">
+        In Google Maps öffnen
+      </a>
+    </div>
+    <!-- ===== ENDE ===== -->
+
+  </main>
+
+  <footer class="fusszeile">
+    <a href="../index.html">← Zurück zur Übersichtskarte</a>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Island-Reiseführer</title>
+
+  <!-- Leaflet-Bibliothek fuer die interaktive Karte (von einem CDN geladen) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="kopfbereich">
+    <svg class="kompass" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M12 3 L12 6 M12 18 L12 21 M3 12 L6 12 M18 12 L21 12" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M12 12 L15 8 L12 16 L9 8 Z" fill="currentColor"/>
+    </svg>
+    <div>
+      <!-- ===== HIER ÄNDERN: Titel und Untertitel der Startseite ===== -->
+      <h1>Unser Island-Reiseführer</h1>
+      <p class="untertitel">Klicke auf einen Ort auf der Karte, um mehr zu erfahren</p>
+      <!-- ===== ENDE ===== -->
+    </div>
+  </header>
+
+  <div class="karten-rahmen">
+    <div id="karte"></div>
+  </div>
+
+  <p class="hinweis-mobil">Tipp: Karte mit zwei Fingern zoomen und verschieben.</p>
+
+  <!-- Reihenfolge wichtig: erst die Ortsliste, dann die Kartenlogik -->
+  <script src="js/locations.js"></script>
+  <script src="js/map.js"></script>
+</body>
+</html>

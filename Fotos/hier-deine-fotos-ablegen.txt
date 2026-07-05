@@ -1,0 +1,13 @@
+Lege hier deine Fotos ab, benannt nach dem Schema foto1.jpg, foto2.jpg, foto3.jpg, ...
+
+Die Nummer ergibt sich aus der Reihenfolge der Orte in deiner Textdatei bzw. aus
+js/locations.js (1 = erster Ort, 2 = zweiter Ort, usw.). Welche Nummer zu welchem
+Ort gehört, siehst du im jeweiligen <img>-Tag der zugehörigen Datei in locations/.
+
+In den Ortsseiten (locations/*.html) sind die Fotos bereits so eingebunden:
+
+<img src="../Fotos/fotoX.jpg" alt="Beschreibung">
+
+Solange die Datei noch fehlt, zeigt der Browser an dieser Stelle nur ein
+gebrochenes Bild-Symbol an – das verschwindet automatisch, sobald du das
+passende Foto hier ablegst.

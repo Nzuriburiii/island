@@ -1,0 +1,71 @@
+=================================================
+ANLEITUNG
+=================================================
+Fülle für jeden Ort, den du ergänzt haben möchtest, einen Block
+wie im Beispiel unten aus und schick mir am Ende die ganze
+Textdatei. Halte dich dabei an die Feldnamen vor dem ":"
+(z.B. "Name:"), damit ich die Datei sicher auslesen kann.
+Ein Ort-Block endet automatisch dort, wo der nächste Block mit
+"### ORT:" beginnt.
+
+Felder:
+
+Name:
+  Name des Ortes, wie er als Überschrift erscheinen soll.
+  Beispiel: Mýrdalssandur
+
+Kurzbezeichnung:
+  1-2 Wörter, die dauerhaft als kleines Label über dem Pin auf
+  der Startkarte stehen sollen.
+  Beispiel: Schwarzer Sandstrand
+
+Koordinaten:
+  Breitengrad, Längengrad – am einfachsten aus Google Maps
+  (Rechtsklick auf den Ort, die angezeigten Zahlen anklicken,
+  um sie zu kopieren).
+  Beispiel: 63.4194, -18.9077
+
+  Alternativ kannst du statt der Koordinaten auch einfach einen
+  Google-Maps-Link einfügen. Trage dann bei "Koordinaten:" ein
+  "-" ein und ergänze eine zusätzliche Zeile:
+  Google-Maps-Link: https://maps.app.goo.gl/dein-link
+
+Foto-Dateiname:
+  Der Dateiname des Fotos, das du (jetzt oder später) in den
+  Ordner "img" legst. Wenn das Foto noch fehlt, schreib einfach
+  "folgt noch".
+  Beispiel: myrdalssandur-1.jpg
+
+Text:
+  Dein Beschreibungstext zu dem Ort. Kann mehrere Zeilen oder
+  Absätze umfassen – schreib einfach so lange weiter, bis der
+  nächste Ort mit "### ORT:" beginnt.
+
+=================================================
+BEISPIEL (ausgefüllt)
+=================================================
+### ORT: Þingvellir
+
+Name: Þingvellir
+Kurzbezeichnung: Nationalpark
+Koordinaten: 64.2559, -21.1295
+Foto-Dateiname: thingvellir-1.jpg
+Text:
+Þingvellir ist ein Nationalpark und UNESCO-Welterbe, in dem sich die
+eurasische und die nordamerikanische Kontinentalplatte auseinander
+bewegen. Hier tagte ab 930 n. Chr. das erste Parlament Islands. Ein
+Spaziergang durch die Verwerfungsspalte Almannagjá ist besonders
+eindrucksvoll.
+
+=================================================
+DEINE ORTE
+(diesen Block kopieren und für jeden weiteren Ort erneut einfügen)
+=================================================
+### ORT:
+
+Name:
+Kurzbezeichnung:
+Koordinaten:
+Foto-Dateiname:
+Text:
+

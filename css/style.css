@@ -1,0 +1,269 @@
+/* ===========================================================
+   ISLAND-REISEFUEHRER — STYLESHEET
+   -----------------------------------------------------------
+   Farben und Grundabstaende stehen ganz oben als Variablen.
+   Wenn du nur die FARBEN aendern willst, reicht es, die Werte
+   im Block ":root" unten anzupassen. Der Rest der Datei
+   benutzt diese Variablen automatisch ueberall.
+   =========================================================== */
+
+:root {
+  /* --- Farben (kuehle islaendische Toene) --- */
+  --farbe-hintergrund: #eef3f6;
+  --farbe-karte-rahmen: #ffffff;
+  --farbe-akzent: #2f6690;       /* Haupt-Akzentfarbe (Gletscherblau) */
+  --farbe-akzent-dunkel: #1f4a68;
+  --farbe-text: #23303a;
+  --farbe-text-hell: #5b6b74;
+  --farbe-weiss: #ffffff;
+
+  /* --- Abstaende / Formen --- */
+  --radius: 10px;
+  --schatten: 0 4px 18px rgba(31, 74, 104, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--farbe-hintergrund);
+  color: var(--farbe-text);
+  line-height: 1.55;
+}
+
+a {
+  color: var(--farbe-akzent);
+}
+
+/* -----------------------------------------------------------
+   HEADER (Startseite und Ortsseiten)
+   ----------------------------------------------------------- */
+
+.kopfbereich {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 24px;
+  background: var(--farbe-weiss);
+  border-bottom: 1px solid #dbe4ea;
+}
+
+.kopfbereich .kompass {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  color: var(--farbe-akzent);
+}
+
+.kopfbereich h1 {
+  font-size: 1.3rem;
+  margin: 0;
+}
+
+.kopfbereich .untertitel {
+  margin: 2px 0 0;
+  font-size: 0.85rem;
+  color: var(--farbe-text-hell);
+}
+
+/* -----------------------------------------------------------
+   STARTSEITE / KARTE
+   ----------------------------------------------------------- */
+
+.karten-rahmen {
+  padding: 18px;
+}
+
+#karte {
+  width: 100%;
+  height: calc(100vh - 150px);
+  min-height: 420px;
+  border-radius: var(--radius);
+  border: 2px dashed #b9cbd6;
+  box-shadow: var(--schatten);
+}
+
+/* Eigene Marker-Pins auf der Karte */
+.ort-marker .pin {
+  position: relative;
+  width: 22px;
+  height: 22px;
+  border-radius: 50% 50% 50% 0;
+  background: var(--farbe-akzent);
+  border: 2px solid var(--farbe-weiss);
+  transform: rotate(-45deg);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+}
+
+.ort-marker .pin::after {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--farbe-weiss);
+}
+
+/* Dauerhaftes Schlagwort-Label ueber jedem Pin (z.B. "Wasserfall") */
+.leaflet-tooltip.orts-label {
+  background: var(--farbe-weiss);
+  border: 1px solid var(--farbe-akzent);
+  color: var(--farbe-akzent-dunkel);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+  white-space: nowrap;
+}
+
+.leaflet-tooltip.orts-label::before {
+  display: none;
+}
+
+/* Leaflet-Popup-Inhalt */
+.popup-inhalt h3 {
+  margin: 0 0 6px;
+  color: var(--farbe-akzent-dunkel);
+}
+
+.popup-inhalt p {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+}
+
+.popup-button {
+  display: inline-block;
+  background: var(--farbe-akzent);
+  color: var(--farbe-weiss) !important;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.popup-button:hover {
+  background: var(--farbe-akzent-dunkel);
+}
+
+.hinweis-mobil {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--farbe-text-hell);
+  padding: 8px 18px 20px;
+}
+
+/* -----------------------------------------------------------
+   ORTS-SEITEN (locations/*.html)
+   ----------------------------------------------------------- */
+
+.zurueck-link {
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: var(--farbe-akzent);
+  white-space: nowrap;
+}
+
+.orts-inhalt {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.orts-inhalt h2 {
+  margin-top: 0;
+  color: var(--farbe-akzent-dunkel);
+}
+
+.hero-foto {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #dbe4ea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--farbe-text-hell);
+  border: 2px dashed #b9cbd6;
+  margin-bottom: 20px;
+}
+
+.hero-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.beschreibung {
+  background: var(--farbe-weiss);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--schatten);
+  margin-bottom: 26px;
+}
+
+.karten-ausschnitt {
+  margin-bottom: 26px;
+}
+
+.karten-ausschnitt h3 {
+  margin-bottom: 10px;
+}
+
+.karten-ausschnitt iframe {
+  width: 100%;
+  height: 320px;
+  border: 0;
+  border-radius: var(--radius);
+  box-shadow: var(--schatten);
+}
+
+.google-maps-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: var(--farbe-akzent);
+  color: var(--farbe-weiss);
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.google-maps-link:hover {
+  background: var(--farbe-akzent-dunkel);
+}
+
+footer.fusszeile {
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--farbe-text-hell);
+  padding: 20px;
+}
+
+/* -----------------------------------------------------------
+   MOBILE ANPASSUNGEN
+   ----------------------------------------------------------- */
+
+@media (max-width: 600px) {
+  .kopfbereich h1 {
+    font-size: 1.1rem;
+  }
+  #karte {
+    height: calc(100vh - 170px);
+  }
+  .orts-inhalt {
+    padding: 16px;
+  }
+}
