@@ -4,7 +4,7 @@ Eine private Homepage mit einer Islandkarte, auf der du Orte markieren kannst. E
 
 Es ist **keine Installation, kein Programm und kein Internet-Baukasten nötig** – die Seite besteht nur aus normalen Dateien (HTML, CSS, JavaScript), die du direkt im Browser öffnen und mit Notepad++ bearbeiten kannst.
 
-## Inhaltsverzeichnis
+## Inhaltsverzeichnis.
 
 - [Überblick über die Dateien](#überblick-über-die-dateien)
 - [Seite lokal testen](#seite-lokal-testen)
