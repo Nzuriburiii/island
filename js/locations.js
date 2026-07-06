@@ -223,6 +223,42 @@ const LOCATIONS = [
     label: "Wasserfall",
     teaser: "Mächtiger, fächerförmiger Wasserfall in den Westfjorden",
     url: "locations/dynjandi.html"
+  },
+  {
+    id: "asbyrgi",
+    name: "Ásbyrgi - die Hufeisenschlucht",
+    lat: 66.03316436112932,
+    lng: -16.502578382213215,
+    label: "Wald (!)",
+    teaser: "Hufeisenförmige Schlucht mit ursprünglichem Birkenwald",
+    url: "locations/asbyrgi.html"
+  },
+  {
+    id: "fjallakaffi",
+    name: "Fjallakaffi - Cafe am Ende der Welt",
+    lat: 65.38499096720895,
+    lng: -15.87735031682871,
+    label: "Cafe",
+    teaser: "Gemütliches Café mitten in einsamer Landschaft",
+    url: "locations/fjallakaffi.html"
+  },
+  {
+    id: "budararfoss",
+    name: "Búðarárfoss - Ein nicht spektakulärer, aber gerade deshalb besonderer Wasserfall",
+    lat: 65.08150452726427,
+    lng: -14.200129732986483,
+    label: "Wasserfall",
+    teaser: "Ruhiger, unbekannter Wasserfall abseits der Touristenpfade",
+    url: "locations/budararfoss.html"
+  },
+  {
+    id: "vestrahorn",
+    name: "Vestrahorn",
+    lat: 64.27358219796855,
+    lng: -15.008691751508008,
+    label: "Aussichtspunkt / Vikinger",
+    teaser: "Markanter Berg mit schwarzem Sandstrand auf Stokksnes",
+    url: "locations/vestrahorn.html"
   }
 
   // Neuen Ort hier einfuegen (Block kopieren, siehe Anleitung oben) ...

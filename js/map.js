@@ -63,4 +63,22 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     }
   });
+
+  // ---------------------------------------------------------------
+  // Sonderbutton "Allgemeine Infos" in der Mitte von Island.
+  // Das ist kein normaler Ort (kein Foto, keine Ortsseite mit Karte),
+  // daher steht er nicht in js/locations.js, sondern fest hier.
+  // Koordinaten = geografischer Mittelpunkt Islands (Hofsjoekull-Gletscher).
+  // ---------------------------------------------------------------
+  const infoIcon = L.divIcon({
+    className: "info-button-marker",
+    html: '<a class="knopf" href="allgemeines.html">Allgemeine Infos</a>',
+    iconSize: [140, 40],
+    iconAnchor: [70, 20]
+  });
+
+  L.marker([64.9864, -18.5867], {
+    icon: infoIcon,
+    zIndexOffset: 1000
+  }).addTo(karte);
 });

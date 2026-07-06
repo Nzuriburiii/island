@@ -4,7 +4,7 @@ Eine private Homepage mit einer Islandkarte, auf der du Orte markieren kannst. E
 
 Es ist **keine Installation, kein Programm und kein Internet-Baukasten nötig** – die Seite besteht nur aus normalen Dateien (HTML, CSS, JavaScript), die du direkt im Browser öffnen und mit Notepad++ bearbeiten kannst.
 
-## Inhaltsverzeichnis.
+## Inhaltsverzeichnis
 
 - [Überblick über die Dateien](#überblick-über-die-dateien)
 - [Seite lokal testen](#seite-lokal-testen)
@@ -20,17 +20,18 @@ Es ist **keine Installation, kein Programm und kein Internet-Baukasten nötig** 
 ```
 island-reisefuehrer/
 ├── index.html              ← Startseite mit der Islandkarte
+├── allgemeines.html         ← Seite mit allgemeinen Island-Reisetipps
 ├── css/style.css            ← Aussehen/Design der ganzen Seite
 ├── js/locations.js          ← HIER trägst du neue Orte ein
 ├── js/map.js                 ← Kartenlogik (normalerweise nicht anfassen)
 ├── locations/
 │   ├── _vorlage.html        ← Vorlage für eine neue Ortsseite (kopieren!)
-│   ├── reykjavik.html        ← Beispiel-Ortsseite
-│   ├── gullfoss.html         ← Beispiel-Ortsseite
-│   └── blaue-lagune.html     ← Beispiel-Ortsseite
+│   └── ... (eine Datei je Ort, z.B. reykjavik.html, godafoss.html, ...)
 ├── Fotos/                     ← hier legst du deine eigenen Fotos ab
 └── README.md                 ← diese Anleitung
 ```
+
+Die Seite `allgemeines.html` ist ein Sonderfall: keine einzelne Location, sondern eine allgemeine Info-Seite (Straßenzustand, Wetter, Tanken, Bezahlen etc.). Sie wird nicht über `js/locations.js` eingebunden, sondern über einen eigenen, größeren Button auf der Karte (Label „Allgemeine Infos", in der Mitte von Island). Dieser Button ist fest in `js/map.js` eingetragen (ganz unten, deutlich kommentiert) – falls du ihn verschieben oder umbenennen willst, findest du ihn dort.
 
 ## Seite lokal testen
 

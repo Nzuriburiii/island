@@ -16,6 +16,8 @@
   --farbe-text: #23303a;
   --farbe-text-hell: #5b6b74;
   --farbe-weiss: #ffffff;
+  --farbe-info-akzent: #c97a2b;       /* Warmer Kontrastton fuer den "Allgemeine Infos"-Button */
+  --farbe-info-akzent-dunkel: #a35f1c;
 
   /* --- Abstaende / Formen --- */
   --radius: 10px;
@@ -129,6 +131,36 @@ a {
 
 .leaflet-tooltip.orts-label::before {
   display: none;
+}
+
+/* Sonderbutton "Allgemeine Infos" in der Mitte von Island (kein normaler
+   Ort-Pin, daher eigene, groessere und andersfarbige Gestaltung) */
+.info-button-marker {
+  background: transparent;
+  border: none;
+}
+
+.info-button-marker .knopf {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--farbe-info-akzent);
+  color: var(--farbe-weiss);
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.35);
+  border: 2px solid var(--farbe-weiss);
+  white-space: nowrap;
+}
+
+.info-button-marker .knopf:hover {
+  background: var(--farbe-info-akzent-dunkel);
 }
 
 /* Leaflet-Popup-Inhalt */
